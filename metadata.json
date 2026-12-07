@@ -1,0 +1,6 @@
+{
+  "name": "GynécoManager",
+  "description": "Logiciel complet de gestion de cabinet de gynécologie-obstétrique : dossiers des patientes, rendez-vous, salle d'attente, suivi des grossesses, échographies, analyses, ordonnances, facturation et caisse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
